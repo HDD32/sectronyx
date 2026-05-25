@@ -1,0 +1,9 @@
+LIBRARY blake3
+EXPORTS
+    blake3_hasher_init
+    blake3_hasher_init_keyed
+    blake3_hasher_init_derive_key
+    blake3_hasher_update
+    blake3_hasher_finalize
+    blake3_hasher_finalize_seek
+    blake3_hasher_reset

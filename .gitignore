@@ -1,0 +1,17 @@
+build/
+bin/
+out/
+x64/
+x86/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+.vs/
+__pycache__/
+*.tmp
+*.partial
+*.resume
